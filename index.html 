@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Maio Laranja</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="hero">
+    <h1>Maio Laranja</h1>
+    <p>Conscientização e combate ao abuso e exploração sexual de crianças e adolescentes</p>
+  </header>
+
+  <main class="container">
+
+    <section class="card">
+      <h2>O que é?</h2>
+      <p>
+        O Maio Laranja é uma campanha nacional de conscientização que busca alertar a sociedade
+        sobre a importância de proteger crianças e adolescentes contra qualquer forma de abuso.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>Por que é importante?</h2>
+      <p>
+        A informação salva vidas. Identificar sinais e denunciar situações suspeitas é essencial
+        para garantir a segurança e o bem-estar das crianças.
+      </p>
+    </section>
+
+    <section class="card highlight">
+      <h2>Denuncie</h2>
+      <p>
+        Disque 100 — Direitos Humanos<br>
+        Em casos urgentes, procure a polícia.
+      </p>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>Maio Laranja © 2026 - Projeto educativo</p>
+  </footer>
+
+</body>
+</html>
